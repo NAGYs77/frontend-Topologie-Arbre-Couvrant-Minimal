@@ -5,7 +5,7 @@ import type {
   NetworkGraph,
 } from '../types';
 
-const API_BASE = 'https://backend-topologie-arbre-couvrant-minimal.onrender.com';
+const API_BASE = 'https://backend-topologie-arbre-couvrant-minimal.onrender.com/api';
 
 
 // C'est une fonction pour faire une requête à l'API.
