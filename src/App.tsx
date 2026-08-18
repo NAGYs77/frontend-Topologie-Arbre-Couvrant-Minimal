@@ -139,7 +139,7 @@ export default function App() {
         </div>
       </header>
 
-      // C'est le contenu principal de l'application.
+     
 
       <main className="layout">
         <section className="panel graph-panel">
@@ -165,7 +165,7 @@ export default function App() {
           <p className="hint">Cliquez sur une ligne pour simuler une panne de segment.</p>
         </section>
 
-        // C'est le contenu secondaire de l'application.
+      
 
         <aside className="sidebar">
           {analysis && (
